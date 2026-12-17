@@ -1,3 +1,4 @@
+import david from './images/david-slutsky.webp'
 import volunteers from './images/volunteers.webp'
 import naturals from './images/naturals.webp'
 import foodDrive from './images/fill-the-truck.webp'
@@ -631,7 +632,7 @@ function Impact() {
             [byars, 'Michael Byars', 'Finalist'],
             [prince, 'Michael Prince', 'Finalist'],
             [amber, 'Amber Reed', 'Finalist'],
-            ['', 'David Slutsky', 'Finalist'],
+            [david, 'David Slutsky', 'Finalist'],
           ].map(([image, name, title]) => (
             <div key={name}>
               {image ? (
